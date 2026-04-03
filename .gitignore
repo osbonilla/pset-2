@@ -1,0 +1,8 @@
+# Ignorar la subida de datos
+*.parquet
+
+# Ignorar archivos temporales
+**/.logs/
+**/.variables/
+**/.operation_history/
+**/.gitkeep
