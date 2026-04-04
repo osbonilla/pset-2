@@ -119,7 +119,7 @@ hola-mundo-datos/                            # Raiz del repositorio
 │                   └── data_exporter.py     # Exporta dims + fact_trips en chunks 50k
 │
 ├── notebooks/                               # Exploracion y prototipado (no productivo)
-│   └── exploracion_ny_taxi.ipynb
+│   └── EDA.ipynb
 │
 ├── docs/
 │   └── architecture_diagram.png             # Diagrama de arquitectura del sistema
